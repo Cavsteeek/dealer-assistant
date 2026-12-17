@@ -101,3 +101,7 @@ app/
 - No conversation memory yet: each request is independent.
 - No auth. Add it before anything is exposed publicly.
 - Ideas: stream responses, add conversation history, add a `WRITE` tool behind human confirmation, add evals (a list of questions with expected tool calls).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
