@@ -20,6 +20,15 @@ A chat API for car dealers. Ask things like *"Which cars in stock are under ₦5
 
 Every response includes `route`, `llm_calls` and `tool_calls`, so you can see what each question cost.
 
+## Get the code
+
+```bash
+git clone https://github.com/Cavsteeek/dealer-assistant.git
+cd dealer-assistant
+```
+
+`.env` is in `.gitignore`, so your API key is never committed.
+
 ## Run it
 
 1. Get a free API key from [Google AI Studio](https://aistudio.google.com) (API keys).
@@ -92,12 +101,3 @@ app/
 - No conversation memory yet: each request is independent.
 - No auth. Add it before anything is exposed publicly.
 - Ideas: stream responses, add conversation history, add a `WRITE` tool behind human confirmation, add evals (a list of questions with expected tool calls).
-
-## Get the code
-
-```bash
-git clone https://github.com/Cavsteeek/dealer-assistant.git
-cd dealer-assistant
-```
-
-`.env` is in `.gitignore`, so your API key is never committed. Copy `.env.example` to `.env` and add your own key.
