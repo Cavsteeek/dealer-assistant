@@ -93,15 +93,11 @@ app/
 - No auth. Add it before anything is exposed publicly.
 - Ideas: stream responses, add conversation history, add a `WRITE` tool behind human confirmation, add evals (a list of questions with expected tool calls).
 
-## Push to GitHub
+## Get the code
 
 ```bash
-git init
-git add .
-git commit -m "Dealer assistant: workflow, agent and hybrid"
-git branch -M main
-git remote add origin https://github.com/<your-username>/dealer-assistant.git
-git push -u origin main
+git clone https://github.com/Cavsteeek/dealer-assistant.git
+cd dealer-assistant
 ```
 
-`.env` is in `.gitignore`, so your API key won't be committed. Check with `git status` before your first push.
+`.env` is in `.gitignore`, so your API key is never committed. Copy `.env.example` to `.env` and add your own key.
